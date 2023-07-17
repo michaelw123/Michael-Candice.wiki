@@ -42,5 +42,42 @@ Few points to note
     1NT open 55-MM GF: 1NT-2H-2S-3H
     1NT open 64-MM: 2D the transfer: 1NT-2C-2D-4D/4H
 
+15. Baze convention after 1NT open: 1NT-2C-2M-3OM interest with singleton
+
+16. 1NT open 4C RKC: 1NT-2C-2M-4C  (no KB after 1NT Open!)
+    1NT open 4D invite: 1NT-2C-2D-4D: 4M support, no singleton, invite
+
+17. void wood answer 03/14/2/2
+
+18. void wood after 1NT open: 1NT-2C-2H-4S/5C/5D (Not KB!)
+                         1NT-2C-2S-4H/5C/5D
+
+19. Defense after woolsey 2C:
+    1NT-(2C)-2D to play
+    1NT-(2C)-2H 5+C GF
+    1NT-(2C)-2S 5+D GF
+    1NT-(2C)-2NT Lebensohl
+    1NT-(2C)-3C C invite
+    1NT-(2C)-3D D invite
+
+20. 2NT open - see wiki
+
+21. Kokish bypass 2S: transfer to broken 6 cards: 2C-2D-2H-2NT to broken C
+
+22. 4C RKC after partner weak 2/3: partner open 2D/2H/2S/3D/3H/3S, 4C RKC
+    partner open 3C: 4D RKC
+
+23. fit showing 4+spport and good 5 card, 7-9 points, while 3M-1 does not promise 5+: (a) partner open 1M at 3/4th seat. (b) partner open 1M opps X or overcall. (c) partner overcall with 1M
+    1S-(X)-3C
+    1H-(1S)-3C
+    P-(P)-1H-(P)-3C
+    (1c)-1S-3D
+  same hand with 10-11 bid 2NT
+
+
+   
+
+
+
 
                 
