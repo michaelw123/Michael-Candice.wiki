@@ -44,8 +44,10 @@ Few points to note
 
 15. Baze convention after 1NT open: 1NT-2C-2M-3OM interest with singleton
 
-16. 1NT open 4C RKC: 1NT-2C-2M-4C  (no KB after 1NT Open!)<br/>
-    1NT open 4D invite: 1NT-2C-2D-4D: 4M support, no singleton, invite
+16. 1NT open: 1NT-2C-2M-4C  (no KB after 1NT Open!)<br/>
+    1NT open: 1NT-2C-2M-4D: 4+M support, no singleton, invite
+    1NT open: 1NT-2H-2S-4C/4D/4H  self splinter
+    1NT open: 1NT-2D-2H-3S/4C/4D self splinter
 
 17. void wood answer 03/14/2/2
 
