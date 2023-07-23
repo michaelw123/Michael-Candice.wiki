@@ -4,7 +4,8 @@ Few points to note
                 1S-2C-2NT 18-19
 
 2. Inverted Minor: 1C-2C-2D: 2-3C<br/>
-                   1C-2C-2NT: 18-19
+                   1C-2C-2NT: 18-19 <br/>
+                   1C-2C-2D-2NT is stoppable
 
 3. 1C-1M-2M-2NT ask, 33433
 
