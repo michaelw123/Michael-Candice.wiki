@@ -41,7 +41,7 @@ Few points to note
 
 14. 1NT open 55-MM  invite: 1NT-2D-2H-2S<br/>
     1NT open 55-MM GF: 1NT-2H-2S-3H<br/>
-    1NT open 64-MM: 2D the transfer: 1NT-2C-2D-4D/4H
+    1NT open 64-MM: 2C then transfer: 1NT-2C-2D-4D/4H
 
 15. Baze convention after 1NT open: 1NT-2C-2M-3OM interest with singleton
 
