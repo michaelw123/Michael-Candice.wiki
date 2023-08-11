@@ -78,6 +78,20 @@ Few points to note
   same hand with 10-11 bid 2NT
 
 
+24. support double for Diamond: <br/>
+    1C-(P)-1D-(1S) - X : 3 Diamonds <br/>
+
+
+25. 2NT Limited raise when responder does not pass<br/>
+    2NT natural when responder passes <br/>
+    (1H) - 1S -(p)-2NT: natural <br/>
+    (1H) - 1S - (X) - 2NT: 10+ 4+S <br/>
+
+
+
+
+
+
 
 
    
