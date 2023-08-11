@@ -83,9 +83,16 @@ Few points to note
 
 
 25. 2NT Limited raise when responder does not pass<br/>
-    2NT natural when responder passes <br/>
     (1H) - 1S -(p)-2NT: natural <br/>
+    2NT natural when responder passes <br/>
     (1H) - 1S - (X) - 2NT: 10+ 4+S <br/>
+    2NT limited raise when right hand bids:<br/>
+    1S - (X) - 2NT<br/>
+    2NT limited raise for passed hand (3 way drury) <br/>
+    P - (P) - 1S -(P)-2NT <br/>
+
+
+
 
 
 
