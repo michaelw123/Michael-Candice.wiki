@@ -62,6 +62,8 @@ Few points to note
     1NT-(2C)-2NT Lebensohl<br/>
     1NT-(2C)-3C C invite<br/>
     1NT-(2C)-3D D invite<br/>
+    1NT-(2C)-X minors<br/>
+This applies to any other two majors overcalls
 
 20. 2NT open - see wiki
 
